@@ -1,0 +1,7 @@
+node_modules
+dist
+dist_electron
+.env
+android
+ios
+*.local
