@@ -1,0 +1,13 @@
+{
+  "appId": "design.koselanco.kensei",
+  "productName": "KENSEI MUSIC",
+  "directories": { "output": "dist_electron" },
+  "files": ["dist/**/*", "electron/**/*"],
+  "mac": {
+    "target": "dmg",
+    "category": "public.app-category.music"
+  },
+  "win": {
+    "target": "nsis"
+  }
+}
